@@ -49,6 +49,7 @@ const AI_CATALOG_SNIPPET = `<!-- In the homepage head, and as an HTTP Link heade
 const SCAN_IS_AGENTIC_SNIPPET = `npx is-agentic example.com`;
 const SCAN_CLI_SNIPPET = `npx ax audit https://example.com`;
 const SCAN_MINTLIFY_SNIPPET = `npx mint score docs.example.com`;
+const SCAN_FERN_SNIPPET = `npx afdocs check https://docs.example.com --format scorecard`;
 const SCAN_AXIS_SNIPPET = `npx @netlify/axis init
 npx @netlify/axis run`;
 
@@ -428,7 +429,7 @@ export default function HomePage() {
           Check your site
         </h2>
         <p className="font-serif text-base text-foreground/85 leading-relaxed mb-5 max-w-2xl">
-          Three public rankers score the site itself, each on a different
+          Four public rankers score the site itself, each on a different
           surface. One report shows how you rank when agents search your
           market, and one harness runs real agents through tasks on your
           product. None of them is the spec. The rankers have a free
@@ -456,6 +457,12 @@ export default function HomePage() {
             body="Mintlify's Agent Score for documentation sites. 29 checks on the Agent-Friendly Documentation Spec."
           />
           <ScanCard
+            href="https://buildwithfern.com/agent-score"
+            name="buildwithfern.com/agent-score"
+            kicker="docs"
+            body="Fern's Agent Score for documentation sites. 22 checks on the Agent-Friendly Documentation Spec, run by the open-source AFDocs engine, with a public leaderboard."
+          />
+          <ScanCard
             href="https://avr.tavily.com"
             name="avr.tavily.com"
             kicker="visibility"
@@ -473,6 +480,7 @@ export default function HomePage() {
           <CodeBlock label="is-agentic.com" code={SCAN_IS_AGENTIC_SNIPPET} />
           <CodeBlock label="ora.ai" code={SCAN_CLI_SNIPPET} />
           <CodeBlock label="mintlify.com/score" code={SCAN_MINTLIFY_SNIPPET} />
+          <CodeBlock label="buildwithfern.com/agent-score" code={SCAN_FERN_SNIPPET} />
           <CodeBlock label="axis.run" code={SCAN_AXIS_SNIPPET} />
         </Fold>
 
@@ -503,6 +511,15 @@ export default function HomePage() {
             className="underline decoration-border decoration-2 underline-offset-4 hover:text-foreground"
           >
             Mintlify Agent Score
+          </a>
+          ,{" "}
+          <a
+            href="https://buildwithfern.com/agent-score#methodology"
+            target="_blank"
+            rel="noreferrer"
+            className="underline decoration-border decoration-2 underline-offset-4 hover:text-foreground"
+          >
+            Fern Agent Score
           </a>
           , and{" "}
           <a
@@ -564,6 +581,12 @@ export default function HomePage() {
               href: "https://www.mintlify.com/score",
               blurb:
                 "the docs ranker: 29 checks on the Agent-Friendly Documentation Spec.",
+            },
+            {
+              title: "Fern Agent Score",
+              href: "https://buildwithfern.com/agent-score",
+              blurb:
+                "a docs ranker: 22 checks on the Agent-Friendly Documentation Spec, scored by the open-source AFDocs engine.",
             },
             {
               title: "ora research",
