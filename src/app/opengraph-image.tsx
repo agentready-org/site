@@ -3,6 +3,11 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { PARTNERS } from "@/components/partners";
 
+// Next.js adds a hash of this file's content to the image URL
+// (/opengraph-image?<hash>), and social sites cache the image by that URL.
+// The logos come from partners.tsx, so a change there alone keeps the old
+// URL and the old cached image: edit this note too when the logos change.
+// Logos last changed: December 2026 (Shopify removed).
 export const alt = "AgentReady — The open standard for agent readiness";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
