@@ -56,9 +56,9 @@ to v1.0 may not conform to v2.0, and `AR-ACT-07` WebMCP is raised from
 - Stripe and Tavily (by Nebius) join the collaborators. The list reads
   Ora, Vercel, Stripe, Auth0, Mintlify, and Tavily across the logo strip,
   metadata, JSON-LD, `/llms.txt`, and README.
-- Google, Elementor, Netlify, Shopify, and Wix join the collaborators.
-  The logo strip lays the eleven logos out in rows of four, and the
-  share image in rows of six and five.
+- Google, Elementor, Netlify, and Wix join the collaborators.
+  The logo strip lays the ten logos out in rows of four, and the
+  share image in rows of six and four.
 - "Check your site" lists Netlify's AXIS (axis.run), an open-source
   harness that runs coding agents through tasks on a product's API, MCP
   server, CLI, or skills and scores each run.
