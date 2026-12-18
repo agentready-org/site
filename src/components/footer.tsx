@@ -57,6 +57,14 @@ export function Footer() {
               mintlify
             </a>
             <a
+              href="https://buildwithfern.com/agent-score"
+              target="_blank"
+              rel="noreferrer"
+              className={footerLink}
+            >
+              fern
+            </a>
+            <a
               href="https://github.com/agentready-org/standard"
               target="_blank"
               rel="noreferrer"

@@ -16,7 +16,7 @@ The spec is published as a single page. Key anchors:
 - `/#read` — Put the answer where agents read
 - `/#act` — Let agents act, not just read
 - `/#beyond` — Check your site (is-agentic.com, ora.ai, Mintlify Agent Score,
-  Tavily Agent Visibility Report, AXIS by Netlify)
+  Fern Agent Score, Tavily Agent Visibility Report, AXIS by Netlify)
 - `/#changelog` — spec version history
 
 Machine-readable artifacts:
